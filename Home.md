@@ -8,7 +8,6 @@ int CpfileTodir(int argc, char *argv[]){
         int i,j;
         int startino,endino;
         char dst[256];
-
         if(*(argv[argc-1]+strlen(argv[argc-1])-1)!='/'){
                 fprintf(stderr,"the component is error!\n");
                 return -1;
