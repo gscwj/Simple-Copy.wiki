@@ -2,15 +2,15 @@
 ## The following is a core code in my program, this function is used for dealing with multiple file copying
 # //CpfileTodir  
 
-`int CpfileTodir(int argc, char *argv[]){`
-        `int dirflag=0,infoflag=0;`
-        `int i,j;`
-        `int startino,endino;`
-        `char dst[256];`
-        `if(*(argv[argc-1]+strlen(argv[argc-1])-1)!='/'){`
-                `fprintf(stderr,"the component is error!\n");`
-                `return -1;`
-        `}`
+`int CpfileTodir(int argc, char *argv[]){`  
+        `int dirflag=0,infoflag=0;`  
+        `int i,j;`  
+        `int startino,endino;`  
+        `char dst[256];`  
+        `if(*(argv[argc-1]+strlen(argv[argc-1])-1)!='/'){`  
+                `fprintf(stderr,"the component is error!\n");`  
+                `return -1;`  
+        `}`  
         `else{`
                 `if(!strcmp(argv[1],"-v"))`
                         `infoflag=1;`
