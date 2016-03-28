@@ -1,6 +1,6 @@
 ### Welcome to the Simple-Copy wiki!
 ## The following is a core code in my program, this function is used for dealing with multiple file copying
-``//3     CpfileTodir
+//3     CpfileTodir
 int CpfileTodir(int argc, char *argv[]){
         int dirflag=0,infoflag=0;
         int i,j;
