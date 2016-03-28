@@ -3,7 +3,7 @@
 ### //CpfileTodir  
 start:CpfileTodir :
 
-int CpfileTodir(int argc, char *argv[]){  
+    int CpfileTodir(int argc, char *argv[]){  
         int dirflag=0,infoflag=0;
         int i,j;
         int startino,endino;
