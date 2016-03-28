@@ -1,7 +1,6 @@
 # Welcome to the Simple-Copy wiki!
 ## The following is a core code in my program, this function is used for dealing with multiple file copying
 ### //CpfileTodir  
-start:CpfileTodir :
 
     int CpfileTodir(int argc, char *argv[]){  
         int dirflag=0,infoflag=0;
